@@ -327,7 +327,7 @@ export default function SystemsWorld() {
     <div className="page-shell systems-shell">
       <div className="systems-heading">
         <div><span className="eyebrow"><span className="eyebrow-dot" /> EXPLORE IN THREE DIMENSIONS</span><h2 id="systems-title">A world of<br /><em>working parts.</em></h2></div>
-        <div className="systems-intro"><span className="systems-index">INTERACTIVE SYSTEMS / 01</span><p>Projects are more than cards. Move through the systems behind them: data, services, and ideas connected in one small world.</p><span className="systems-hint"><span className="drag-glyph">↔</span> DRAG TO ORBIT <span>·</span> SELECT A NODE</span></div>
+        <div className="systems-intro"><span className="systems-index">INTERACTIVE SYSTEMS / 01</span><p>Projects are more than cards. Move through the systems behind them: data, services, and ideas connected in one small world.</p></div>
       </div>
       <div className={`systems-stage ${webglAvailable ? '' : 'systems-fallback'}`}>
         <div className="systems-stage-top"><span><span className="stage-live-dot" /> SYSTEM MAP / ONLINE</span><span>JIIT · NOIDA <span className="stage-cross">+</span></span></div>
