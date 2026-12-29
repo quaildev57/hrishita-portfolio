@@ -7,7 +7,7 @@ import atomicNorthLogo from './assets/atomic-north.png?inline'
 import awcLogo from './assets/awc-software.png?inline'
 import jiitLogo from './assets/jiit.png?inline'
 import dpsLogo from './assets/dps.png?inline'
-import portrait from './assets/hrishita-portrait.jpg?inline'
+import portrait from './assets/hrishita-portrait.webp'
 import valkeyLogo from './assets/valkey.png?inline'
 import codexLogo from './assets/codex.svg?raw'
 import {
@@ -193,7 +193,7 @@ function Hero() {
         <div className="hero-socials"><span>FIND ME HERE</span><a href={links.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={17} /></a><a href={links.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={18} /></a><a href={links.leetcode} target="_blank" rel="noreferrer" aria-label="LeetCode"><Code2 size={17} /></a></div>
       </div>
       <div className="hero-art">
-        <div className="art-frame"><div className="art-topline"><span>PROFILE / 01</span><span>NOIDA, IN</span></div><div className="art-portrait" style={{ "--portrait-image": `url(${portrait})` }}><img className="hero-portrait-image" src={portrait} alt="Hrishita Raj Singh" width="200" height="200" fetchPriority="high" /></div><div className="art-bottomline"><span>CURIOUS BY NATURE</span><span>BUILDING WITH INTENT <ArrowUpRight size={12} /></span></div></div>
+        <div className="art-frame"><div className="art-topline"><span>PROFILE / 01</span><span>NOIDA, IN</span></div><div className="art-portrait"><img className="hero-portrait-image" src={portrait} alt="Hrishita Raj Singh" width="800" height="800" fetchPriority="high" /></div><div className="art-bottomline"><span>CURIOUS BY NATURE</span><span>BUILDING WITH INTENT <ArrowUpRight size={12} /></span></div></div>
         <div className="art-note"><span className="note-star">✳</span><span>Ideas into<br />interfaces.</span></div><div className="art-index">01 — 04</div>
       </div>
     </div>

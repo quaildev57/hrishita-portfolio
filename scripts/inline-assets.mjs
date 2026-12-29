@@ -21,8 +21,11 @@ const [script, styles] = await Promise.all([
   readFile(stylePath, 'utf8'),
 ])
 
+// Preserve the bundle's URL as the base for emitted assets after inlining.
+const inlineScript = script.replaceAll('import.meta.url', `new URL(${JSON.stringify(scriptTag[1])}, document.baseURI).href`)
+
 html = html
-  .replace(scriptTag[0], () => `<script type="module">${script.replace(/<\/script/gi, match => '<' + String.fromCharCode(92) + match.slice(1))}</script>`)
+  .replace(scriptTag[0], () => `<script type="module">${inlineScript.replace(/<\/script/gi, match => '<' + String.fromCharCode(92) + match.slice(1))}</script>`)
   .replace(styleTag[0], () => `<style>${styles.replace(/<\/style/gi, match => '<' + String.fromCharCode(92) + match.slice(1))}</style>`)
 
 await writeFile(htmlPath, html)

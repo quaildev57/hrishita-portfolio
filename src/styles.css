@@ -87,9 +87,8 @@ button { font: inherit; }
 .art-topline, .art-bottomline { display: flex; min-height: 25px; color: #8c9b8e; font-size: 7px; letter-spacing: .1em; justify-content: space-between; align-items: center; }
 .art-bottomline { min-height: 28px; color: #d3d7cc; }
 .art-bottomline span:last-child { display: inline-flex; align-items: center; gap: 4px; }
-.art-portrait { position: relative; display: flex; height: 390px; overflow: hidden; align-items: center; justify-content: center; isolation: isolate; background: #433e38; }
-.art-portrait::before { position: absolute; z-index: -1; inset: -25px; background: linear-gradient(rgb(20 25 20 / 22%), rgb(20 25 20 / 35%)), var(--portrait-image) center / cover; filter: blur(24px); content: ''; }
-.hero-portrait-image { display: block; width: min(76%, 240px); height: auto; aspect-ratio: 1; object-fit: contain; border: 1px solid rgb(255 255 255 / 45%); border-radius: 4px; box-shadow: 0 12px 35px rgb(0 0 0 / 28%); }
+.art-portrait { position: relative; width: 100%; aspect-ratio: 1; overflow: hidden; background: #433e38; }
+.hero-portrait-image { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .portrait-halo { position: absolute; width: 260px; height: 310px; top: 46px; left: 50%; border: 1px solid rgb(16 27 25 / 22%); border-radius: 49% 49% 4px 4px; transform: translateX(-50%); }
 .portrait-sun { position: absolute; width: 184px; height: 184px; top: 57px; right: 51px; background: #d6f36a; border-radius: 50%; }
 .portrait-arc { position: absolute; z-index: 1; border: 1px solid rgb(16 27 25 / 35%); border-radius: 50%; transform: rotate(-26deg); }
@@ -450,7 +449,6 @@ button { font: inherit; }
   .hero-content { grid-template-columns: 1fr .84fr; gap: 24px; }
   .hero h1 { font-size: clamp(62px, 8.5vw, 88px); }
   .hero-art { padding-inline: 5px; }
-  .art-portrait { height: 340px; }
   .portrait-halo { width: 220px; height: 276px; }
   .portrait-sun { width: 155px; height: 155px; right: 35px; }
   .arc-a { left: -4px; }.arc-b { left: 24px; }
@@ -487,7 +485,6 @@ button { font: inherit; }
   .hero-socials { margin-top: 31px; }
   .hero-art { width: min(340px, 87%); margin: 28px auto 10px; }
   .art-frame { padding: 10px; }
-  .art-portrait { height: min(76vw, 320px); }
   .portrait-halo { width: 70%; height: 75%; top: 12%; }
   .portrait-sun { width: 42%; height: auto; aspect-ratio: 1; top: 11%; right: 11%; }
   .portrait-initials { font-size: clamp(100px, 30vw, 138px); }
